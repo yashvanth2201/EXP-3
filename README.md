@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 3 – STAIRCASE WIRING
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:YASHVANTH B** | | **Reg. No.:26012368** | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:03/12/2026** | | **Batch / Section:B.E.CSE** | |
 
 ---
 
@@ -47,13 +47,16 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-*[ Insert the direct connection circuit diagram here ]*
+<img width="604" height="360" alt="WhatsApp Image 2026-12-03 at 6 17 56 PM" src="https://github.com/user-attachments/assets/c7a0a6f8-0084-42c5-8bda-f5bf9fd8756f" />
+
 
 **Figure 1:** Staircase wiring – direct connection
 
 ### Tabulation 1: Truth table – direct connection
 
 *Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+<img width="356" height="288" alt="WhatsApp Image 2026-12-03 at 6 17 56 PM (2)" src="https://github.com/user-attachments/assets/9da71852-0890-4336-9280-adcd45a48733" />
+
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
@@ -66,13 +69,18 @@ To control the status of the given lamp by using two-way switches.
 
 ### Circuit diagram
 
-*[ Insert the cross connection circuit diagram here ]*
+<img width="584" height="308" alt="WhatsApp Image 2026-12-03 at 6 17 56 PM (1)" src="https://github.com/user-attachments/assets/12b46334-acdd-4952-ae88-e236c8df1e10" />
+
 
 **Figure 2:** Staircase wiring – cross connection
 
 ### Tabulation 2: Truth table – cross connection
 
 *Enter the switch position as UP / DOWN (or 1 / 0) and the lamp status as ON / OFF for each combination.*
+<img width="372" height="248" alt="WhatsApp Image 2026-12-03 at 6 17 57 PM" src="https://github.com/user-attachments/assets/f93316f2-c75b-4dcb-bb06-25036522897f" />
+<img width="1599" height="1256" alt="WhatsApp Image 2026-12-03 at 6 17 57 PM (1)" src="https://github.com/user-attachments/assets/d2d7f25b-a29f-42bd-ad00-937f521c6e39" />
+
+
 
 | S. No. | Switch S1 position | Switch S2 position | Lamp status (ON / OFF) |
 |:---:|:---:|:---:|:---:|
@@ -87,13 +95,15 @@ Build both the direct and cross connection circuits in Proteus using an AC sourc
 
 ### A. Direct connection – simulation
 
-*[ Paste the Proteus direct connection simulation screenshot here ]*
+<img width="1080" height="340" alt="IMG_20261203_185723 jpg" src="https://github.com/user-attachments/assets/4c769e9f-73e1-4c9b-8448-f96393b7c82a" />
+
 
 **Figure 3:** Proteus simulation – direct connection
 
 ### B. Cross connection – simulation
 
-*[ Paste the Proteus cross connection simulation screenshot here ]*
+<img width="1080" height="368" alt="IMG_20261203_185736 jpg" src="https://github.com/user-attachments/assets/4db85277-ab0d-4bd5-9ec7-9eb55a59618f" />
+
 
 **Figure 4:** Proteus simulation – cross connection
 
